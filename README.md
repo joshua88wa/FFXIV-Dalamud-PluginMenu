@@ -1,3 +1,5 @@
+[![AI-DECLARATION: copilot](https://img.shields.io/badge/%E4%B7%BC%20AI--DECLARATION-copilot-fee2e2?labelColor=fee2e2)](https://ai-declaration.md)
+
 After making this plugin I stumbled upon an almost identical plugin to this one made by an actual programmer, I recommend you check it out.
 <img src="https://raw.githubusercontent.com/BoxuChan/PluginList/refs/heads/main/PluginList/assets/icon.png" width="18"> [PluginList](https://github.com/BoxuChan/PluginList) by [BoxuChan](https://github.com/BoxuChan)
    ```
@@ -143,7 +145,7 @@ Open an issue:
 Umbra has a Plugin List toolbar widget that does something similar, and using it is
 what prompted this. No code from it is used here.
 
-Written with the help of an LLM, in case that matters to you.
+How AI was used in this project is described in [AI-DECLARATION.md](AI-DECLARATION.md).
 
 ## Building
 
